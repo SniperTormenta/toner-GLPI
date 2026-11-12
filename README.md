@@ -1,5 +1,5 @@
 ﻿# Учет картриджей для GLPI
-<img width="600" height="600" alt="изображение" src="https://github.com/user-attachments/assets/aeaa9a4f-5988-4d10-b853-ec2ca6ce13e5" />
+<img width="200" height="200" alt="изображение" src="https://github.com/user-attachments/assets/aeaa9a4f-5988-4d10-b853-ec2ca6ce13e5" />
 
 Учет картриджей и барабанов по площадкам: таблица по образцу Excel, пополнение, выдача, списание, журнал, справочники и статистика.
 
