@@ -1,0 +1,752 @@
+[
+    {
+        "id":  1,
+        "name":  "Xerox Phaser 3300MFPX",
+        "refs":  "106R01411, 106R01412",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Xerox",
+        "drum":  "-"
+    },
+    {
+        "id":  2,
+        "name":  "Xerox Work Centre 3210\nXerox Work Centre 3220",
+        "refs":  "106R01485, 106R01486, 106R01487",
+        "stock":  [
+                      18,
+                      6,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Xerox",
+        "drum":  "-"
+    },
+    {
+        "id":  3,
+        "name":  "Xerox WorkCentre 3225 DNI \nXerox B215",
+        "refs":  "106R02778, 106R02782, 106R04348, 106R04349, 650N05458, T106R02778",
+        "stock":  [
+                      5,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Xerox",
+        "drum":  "101R00664"
+    },
+    {
+        "id":  4,
+        "name":  "Xerox WorkCentre 3325 DNI",
+        "refs":  "106R02308, 106R02310, 106R02312, 106R02651",
+        "stock":  [
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Xerox",
+        "drum":  "-"
+    },
+    {
+        "id":  5,
+        "name":  "Xerox WorkCentre 3345DNI",
+        "refs":  "106R03621, 106R03623, 650N05434",
+        "stock":  [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Xerox",
+        "drum":  "101R00555"
+    },
+    {
+        "id":  6,
+        "name":  "Xerox Work Centre 6515 N",
+        "refs":  "106R03481, 106R03482, 106R03483, 106R03484, 106R03485, 106R03486, 106R03487, 106R03488, 106R03693, 106R03694, 106R03695",
+        "stock":  [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Xerox",
+        "drum":  "108R01417, 108R01418, 108R01419, 108R01420"
+    },
+    {
+        "id":  7,
+        "name":  "Xerox C235",
+        "refs":  "006R04387, 006R04388, 006R04389, 006R04390, 006R04395, 006R04396, 006R04397, 006R04398",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Xerox",
+        "drum":  "-"
+    },
+    {
+        "id":  8,
+        "name":  "Xerox VersaLink C405DN",
+        "refs":  "106R03508, 106R03509, 106R03510, 106R03511, 106R03520, 106R03521, 106R03522, 106R03523, 106R03532, 106R03533, 106R03534, 106R03535,",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Xerox",
+        "drum":  " "
+    },
+    {
+        "id":  9,
+        "name":  "HP LaserJet Pro M127\nHP LaserJet M225 rdn",
+        "refs":  "CF283A, CF283X(оригинал только для M225), Canon 737, Canon 737H",
+        "stock":  [
+                      7,
+                      4,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  10,
+        "name":  "HP LaserJet Pro MFP132a",
+        "refs":  "CF218A, CF218X, CF218XL",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "CF219A, Canon 049"
+    },
+    {
+        "id":  11,
+        "name":  "HP laser MFP 135w",
+        "refs":  " W1105A, W1106A, W1107A  ",
+        "stock":  [
+                      5,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  12,
+        "name":  "HP Color Laser 150a\nHP Laser Jet 179 fnw",
+        "refs":  "W2070A, W2071A, W2072A, W2073A    ",
+        "stock":  [
+                      0,
+                      2,
+                      1,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  13,
+        "name":  "HP Laser Jet Pro 200 color",
+        "refs":  "CF210A, CF211A,CF212A,CF213A,CF210X",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "CE314A, Canon 029 "
+    },
+    {
+        "id":  14,
+        "name":  "HP LaserJet Pro M227 fdw",
+        "refs":  "CF230A, CF230X , Canon 051, Canon 051H",
+        "stock":  [
+                      8,
+                      0,
+                      4,
+                      1,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "CF232A "
+    },
+    {
+        "id":  15,
+        "name":  "HP Color LaserJetPro 200 color M252n",
+        "refs":  " CF400A, CF401A, CF402A, CF403A, CF400X, CF401X, CF402X, CF403X",
+        "stock":  [
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  16,
+        "name":  "HP Color laserJet Pro MFP M283fdw",
+        "refs":  " W2210A, W2211A, W2212A, W2213A, W2210X, W2211X, W2212X, W2213X",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  17,
+        "name":  "HP LaserJet Pro 400 М401 dn\nHP LaserJet P2035\nCanon i-Sensys MF 411",
+        "refs":  "CF280A, CF280X, CE505A, CE505X, Canon 719, Canon 719H, Canon 720, Canon 720H, C-EXV40",
+        "stock":  [
+                      12,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  18,
+        "name":  "HP LaserJet Pro M402 dn\nHP laserJet Pro 400 M426dw",
+        "refs":  "CF226A, CF226X, Canon 052, Canon 052H",
+        "stock":  [
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  19,
+        "name":  "HP LaserJet Pro М404dw\nHP LaserJet Pro 400 M428 dw",
+        "refs":  " CF259A, CF259X, Canon 057, Canon 057H",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  20,
+        "name":  "HP Laser Jet MFP M436 dn",
+        "refs":  " CF256A, CF256X",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "CF257A "
+    },
+    {
+        "id":  21,
+        "name":  "HP Color LaserJet Pro MFP M477fnw",
+        "refs":  "CF410A, CF411A, CF412A, CF413A, CF410X, CF411X, CF412X, CF413X",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  22,
+        "name":  "HP Color Laser Jet Pro M479 dw",
+        "refs":  "W2030A, W2031A, W2032A, W2033A, W2030X, W2031X, W2032X, W2033X, 415A CMYK, 415X CMYK",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  23,
+        "name":  "HP LaserJet Enterprise M506dn",
+        "refs":  "CF287AS, CF287A, CF287X, Canon 041, Canon 041H",
+        "stock":  [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  24,
+        "name":  "HP Laser Jet 1005\nHP LaserJetPro M1212nf\nHP LaserJet M1132 MFP\nCanon I-Sensys LBP6000B",
+        "refs":  "CE285L, CE285A, CB435A, CB436A, Canon 712, Canon 713, Canon 725",
+        "stock":  [
+                      1,
+                      2,
+                      4,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  25,
+        "name":  "HP LaserJet ProColor CP1025\nCanon LBP7018C",
+        "refs":  " CE310A, CE311A, CE312A, CE313A, CF350A, CF351A, CF352A, CF353A, Canon 729 CMYK",
+        "stock":  [
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "CE314A, Canon 029 "
+    },
+    {
+        "id":  26,
+        "name":  "HP Laser Jet 1320",
+        "refs":  "Q5949A, Q5949X, Q7549A, Q7553A, Q7553X, Canon 708, Canon 708H, Canon 715, Canon 715H",
+        "stock":  [
+                      6,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  27,
+        "name":  "HP Laser Jet Professional P1606 dn",
+        "refs":  "CE278L, CE278A, CE278X, Canon 726, Canon 726H, Canon 728, Canon 728H",
+        "stock":  [
+                      12,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  "-"
+    },
+    {
+        "id":  28,
+        "name":  "HP LJ 3050",
+        "refs":  "Q2612L, Q2612A, Q2612X, Canon 703",
+        "stock":  [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "HP",
+        "drum":  " "
+    },
+    {
+        "id":  29,
+        "name":  "Kyocera Ecosys P2040DN",
+        "refs":  "TK-1160, TK-1170",
+        "stock":  [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Kyocera",
+        "drum":  "DK-1150 "
+    },
+    {
+        "id":  30,
+        "name":  "Kyocera M2530DN",
+        "refs":  "TK-1130 ",
+        "stock":  [
+                      9,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Kyocera",
+        "drum":  " "
+    },
+    {
+        "id":  31,
+        "name":  "Kyocera Ecosys M2735dn",
+        "refs":  "TK-1200 ",
+        "stock":  [
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Kyocera",
+        "drum":  " "
+    },
+    {
+        "id":  32,
+        "name":  "Kyocera Ecosys M3645dn",
+        "refs":  "TK-3060, TK-3160",
+        "stock":  [
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Kyocera",
+        "drum":  " "
+    },
+    {
+        "id":  33,
+        "name":  "Kyocera Ecosys P5021 cdw",
+        "refs":  "TK-5220CMYK, TK-5230CMYK",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Kyocera",
+        "drum":  " "
+    },
+    {
+        "id":  34,
+        "name":  "Kyocera FS-C5150DN",
+        "refs":  " TK-580CMYK",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Kyocera",
+        "drum":  " "
+    },
+    {
+        "id":  35,
+        "name":  "Kyocera FS6525 MFP",
+        "refs":  "TK-475 ",
+        "stock":  [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Kyocera",
+        "drum":  " "
+    },
+    {
+        "id":  36,
+        "name":  "Kyocera Taskaalfa 1800",
+        "refs":  "TK-4105",
+        "stock":  [
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Kyocera",
+        "drum":  " "
+    },
+    {
+        "id":  37,
+        "name":  "Pantum C1100ADW",
+        "refs":  "CTL-1100 CMYK, CTL-1100H CMYK, CTL-1100X CMYK  ",
+        "stock":  [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Pantum",
+        "drum":  " "
+    },
+    {
+        "id":  38,
+        "name":  "Pantum BM5100ADW",
+        "refs":  "TL-5120, TL-5120H, TL-5120X ",
+        "stock":  [
+                      2,
+                      0,
+                      0,
+                      2,
+                      0,
+                      0
+                  ],
+        "brand":  "Pantum",
+        "drum":  ""
+    },
+    {
+        "id":  39,
+        "name":  "Pantum M6700DW",
+        "refs":  "TL-420, TL-420H, TL-420X ",
+        "stock":  [
+                      6,
+                      0,
+                      0,
+                      4,
+                      0,
+                      0
+                  ],
+        "brand":  "Pantum",
+        "drum":  "DL-420, DL-420P"
+    },
+    {
+        "id":  40,
+        "name":  "Катюша М133",
+        "refs":  "CLI-451 CMYK, CLI-451XL CMYK, PGI-450PG, PGI-450XL",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Катюша",
+        "drum":  " "
+    },
+    {
+        "id":  41,
+        "name":  "Canon Pixma iX6840",
+        "refs":  "CLI-451 CMYK, CLI-451XL CMYK, PGI-450PG, PGI-450XL",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Canon",
+        "drum":  " "
+    },
+    {
+        "id":  42,
+        "name":  "Epson Exceed Yoyr Vision PLQ 20/20M",
+        "refs":  "C13S015339BA, S015339",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Epson",
+        "drum":  " "
+    },
+    {
+        "id":  43,
+        "name":  "Epson L805",
+        "refs":  "T6731, T6732, T6733, T6734, T6735, T6736",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Epson",
+        "drum":  " "
+    },
+    {
+        "id":  44,
+        "name":  "Epson LQ-2190",
+        "refs":  " C13S015086BA, S015086",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Epson",
+        "drum":  " "
+    },
+    {
+        "id":  45,
+        "name":  "ML-2950NDR/SGL-ML-2950NDR",
+        "refs":  "MLT-D103S, MLT-D103L ",
+        "stock":  [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Остальные",
+        "drum":  " "
+    },
+    {
+        "id":  46,
+        "name":  "Samsung ML-1210",
+        "refs":  "ML-1210D3 ",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Остальные",
+        "drum":  " "
+    },
+    {
+        "id":  47,
+        "name":  "Sharp AR5516",
+        "refs":  "AR-020T ",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Остальные",
+        "drum":  " "
+    },
+    {
+        "id":  48,
+        "name":  "Brother HL 2240/2240R/2250/2250DN",
+        "refs":  "TN-2275",
+        "stock":  [
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Остальные",
+        "drum":  ""
+    },
+    {
+        "id":  49,
+        "name":  "Kyocera TASKalfa 180, 181, 220, 221",
+        "refs":  "TK-435",
+        "stock":  [
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Нет на балансе",
+        "drum":  "DR-2335 "
+    },
+    {
+        "id":  50,
+        "name":  "Brother DCP-L2520 DWR",
+        "refs":  "TN-2335, TN-2375, TN-2375X",
+        "stock":  [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                  ],
+        "brand":  "Нет на балансе",
+        "drum":  "DR-2335 "
+    }
+]
